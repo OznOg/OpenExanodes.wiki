@@ -10,3 +10,4 @@ Welcome to the OpenExanodes wiki!
 * check if exa_bd cannot be done thanks to a third party lib
 * integrate ext4 file system (should be quite strait forward)
 * integrate with a distributed FS (ocfs2 or gfs2)
+* correct integration in systemd
